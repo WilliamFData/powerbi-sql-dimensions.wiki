@@ -1,4 +1,4 @@
-Dim_Date
+# Dim_Date
 | Colume Name    | Description    |
 |----------------|----------------|
 | DATE_DIM_ID  | Intended for use with large fact tables to optimize storage. For standard joins, prefer using the DATE column.  |
@@ -25,7 +25,7 @@ Dim_Date
 
 \* These columns rely on daily refreshes as they use today's date as a reference.
 
-Dim_Date_Period
+# Dim_Date_Period
 | Colume Name    | Description    |
 |----------------|----------------|
 | DATE_DIM_ID  | Used to join to Dim_Date  |
