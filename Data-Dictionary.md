@@ -24,3 +24,10 @@ Dim_Date
 | YEAR_OFFSET*  | Yearly offset from today  |
 
 \* These columns rely on daily refreshes as they use today's date as a reference.
+
+Dim_Date_Period
+| Colume Name    | Description    |
+|----------------|----------------|
+| DATE_DIM_ID  | Used to join to Dim_Date  |
+| DATE_PERIOD  | Date period description  |
+| PERIOD_ORDER  | Order of periods used in Power BI  |
