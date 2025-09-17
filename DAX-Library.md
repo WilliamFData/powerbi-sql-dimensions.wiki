@@ -1,1 +1,3 @@
-Welcome to the DAX Library
+Welcome to the DAX Library!
+
+Differences between SDLY and SPLY:
