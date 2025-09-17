@@ -11,6 +11,7 @@
 | DAY_OF_WEEK_NUM  | Day of week number (e.g., 1 = Monday)  |
 | DAY_OF_WEEK_DESC  | Day name (e.g., Mon)  |
 | ISO_WEEK  | ISO 8601 week number  |
+| SAME_DAY_KEY  | Concatenation of ISO_WEEK and DAY_OF_WEEK_NUM  |
 | START_OF_WEEK  | Date of the Monday of the week  |
 | END_OF_WEEK  | Date of the Sunday of the week  |
 | QUARTER  | Calendar quarter (1–4)  |
