@@ -1,4 +1,4 @@
-##Dim_Date
+Dim_Date
 | Colume Name    | Description    |
 |----------------|----------------|
 | DATE_DIM_ID  | Intended for use with large fact tables to optimize storage. For standard joins, prefer using the DATE column.  |
