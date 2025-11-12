@@ -1,4 +1,9 @@
 # Dim_Date
+- Covers 2000-2050 (easily extendable)
+- Supports **financial year starting in July**
+- Can be marked as the **offical Date Table** in Power BI
+
+
 | Colume Name    | Description    |
 |----------------|----------------|
 | DATE_DIM_ID  | Intended for use with large fact tables to optimize storage. For standard joins, prefer using the DATE column.  |
