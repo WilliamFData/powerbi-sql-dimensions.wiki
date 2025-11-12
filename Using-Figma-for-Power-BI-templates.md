@@ -8,3 +8,7 @@ Figma is a cloud-based design and prototyping tool widely used for UI/UX design.
 - **Brand Consistency:** Apply corporate colors, fonts, and themes easily.
 - **Export Options:** Export as PNG or SVG for clean integration into Power BI.
 - **Free Tier Available:** Figma offers a robust free plan, perfect for individuals or small teams - no cost barrier to start designing.
+
+Example background using Power BI:
+
+Example background using Figma:
