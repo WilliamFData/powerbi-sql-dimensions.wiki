@@ -5,8 +5,8 @@
 
 ## 🔍 Core Sections
 - [Data Dictionary](Data-Dictionary)
-- [DAX Library](DAX-Library)
    - [Dim_Date](#dim_date)
+- [DAX Library](DAX-Library)
 - Example Model Usage
 
 ## 📈 Power Bi Showcases
