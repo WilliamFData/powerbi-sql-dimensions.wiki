@@ -9,7 +9,7 @@ This wiki is your central hub for best practices, reusable code snippets, and da
 
 ---
 
-## Dimensions Included
+## Dimensions
 ### Dim_Date
 - Covers 2000-2050 (easily extendable)
 - Supports **financial year starting in July**
