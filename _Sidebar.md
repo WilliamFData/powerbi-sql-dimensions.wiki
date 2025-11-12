@@ -1,6 +1,7 @@
 # 📚 Navigation
 - [Home](Home)
    - [Table of Contents](Table-of-Contents)
+   - [Dimensions](Dimensions)
    - [Useful Links](Useful-Links)
 
 ## 🔍 Core Sections
