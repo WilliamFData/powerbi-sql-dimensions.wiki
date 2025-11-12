@@ -2,7 +2,7 @@
 <img width="965" height="745" alt="image" src="https://github.com/user-attachments/assets/7f72526d-402c-4f4f-b231-c13671507713" />
 
 ---
-
+## SQL Query
 SQL query combining multiple dimensions:
 ```sql
 SELECT 
