@@ -1,8 +1,8 @@
 # 📚 Navigation
 - [Home](Home)
-   - [Table of Contents](Table-of-Contents)
-   - [Dimensions](Dimensions)
-   - [Useful Links](Useful-Links)
+   - [Table of Contents](Home#Table-of-Contents)
+   - [Dimensions](Home#Dimensions)
+   - [Useful Links](Home#Useful-Links)
 
 ## 🔍 Core Sections
 - [Data Dictionary](Data-Dictionary)
