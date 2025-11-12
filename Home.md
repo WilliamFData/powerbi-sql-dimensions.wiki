@@ -15,6 +15,6 @@ This wiki includes:
 
 ---
 
-## 🔗 Quick Links
+## Quick Links
 - [Dim_Date](./Data-Dictionary/Dim_DateAXMeasures
 - [SQL Joins &CTEs
