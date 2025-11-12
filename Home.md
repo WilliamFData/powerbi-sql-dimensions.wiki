@@ -1,5 +1,3 @@
-# Power BI | DAX | SQL Knowledge Base
-
 Welcome to the **Power BI / SQL / DAX Dimensions Wiki**!  
 This wiki is your central hub for best practices, reusable code snippets, and data modeling standards.
 
