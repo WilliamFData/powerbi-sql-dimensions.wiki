@@ -11,7 +11,7 @@ This wiki is your central hub for best practices, reusable code snippets, and da
 
 This wiki includes:
 - **Data Dictionary** for key tables and columns
-- **DAX Library for useful Power BI Measures
+- **DAX Library** for useful Power BI Measures
 
 ---
 
