@@ -6,6 +6,9 @@
 ## 🔍 Core Sections
 - [Data Dictionary](Data-Dictionary)
 - [DAX Library](DAX-Library)
-- Cascading Date Filters
 - Example Model Usage
+
+## Power Bi Showcases
+- Cascading Date Filters
 - SDLY vs SPLY
+- Using Figma for Power BI templates
