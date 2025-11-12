@@ -25,6 +25,11 @@ This wiki is your central hub for best practices, reusable code snippets, and da
 ### Dim_Weather
 - TBC
 
+- The Date Dimension is marked as the **Date Table**
+- Dimensions connect to the Fact table in a **star schema** layout
+- Simplifies time intelligence (MTD, YTD, FYTD, etc.) and improved report performance.
+- The relationship between the Dim_Date and Dim_Date_Period runs both ways to allow for filtering
+
 ---
 
 ## Useful Links
