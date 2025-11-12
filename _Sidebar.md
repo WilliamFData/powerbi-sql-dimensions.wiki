@@ -5,7 +5,7 @@
 
 ## 🔍 Core Sections
 - [Data Dictionary](Data-Dictionary)
-   - [Dim_Date](#dim_date)
+   - [Dim_Date](Data-Dictionary#dim_date)
 - [DAX Library](DAX-Library)
 - Example Model Usage
 
