@@ -1,7 +1,9 @@
 ## Example in Power BI
 <img width="965" height="745" alt="image" src="https://github.com/user-attachments/assets/7f72526d-402c-4f4f-b231-c13671507713" />
 
-Query combining multiple dimensions:
+---
+
+SQL query combining multiple dimensions:
 ```sql
 SELECT 
 	  DD.DATE
