@@ -1,6 +1,14 @@
 Welcome to the **Power BI / SQL / DAX Dimensions Wiki**!  
 This wiki is your central hub for best practices, reusable code snippets, and data modeling standards.
 
+---
+
+## Table of Contents
+- Data Dictionary
+- DAX Library
+
+---
+
 ## Dimensions Included
 ### Dim_Date
 - Covers 2000-2050 (easily extendable)
@@ -16,12 +24,6 @@ This wiki is your central hub for best practices, reusable code snippets, and da
 
 ### Dim_Weather
 - TBC
-
----
-
-## Table of Contents
-- Data Dictionary
-- DAX Library
 
 ---
 
