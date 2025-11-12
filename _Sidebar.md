@@ -8,7 +8,7 @@
 - [DAX Library](DAX-Library)
 - Example Model Usage
 
-## https://upload.wikimedia.org/wikipedia/commons/c/cf/Microsoft_Power_BI_Logo.svg Power Bi Showcases
+## !Power BI Power Bi Showcases
 - Cascading Date Filters
 - SDLY vs SPLY
 - Using Figma for Power BI templates
