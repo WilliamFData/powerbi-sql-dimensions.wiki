@@ -1,15 +1,27 @@
 Welcome to the **Power BI / SQL / DAX Dimensions Wiki**!  
 This wiki is your central hub for best practices, reusable code snippets, and data modeling standards.
 
+## Dimensions Included
+### Dim_Date
+- Covers 2000-2050 (easily extendable)
+- Supports **financial year starting in July**
+- Can be marked as the **offical Date Table** in Power BI
+
+### Dim_Date_Period
+- Parent of Dim_Date
+- Used for defaults in Power BI
+
+### Dim_Geography
+- TBC
+
+### Dim_Weather
+- TBC
+
 ---
 
 ## Table of Contents
 - Data Dictionary
 - DAX Library
-
-This wiki includes:
-- **Data Dictionary** for key tables and columns
-- **DAX Library** for useful Power BI Measures
 
 ---
 
