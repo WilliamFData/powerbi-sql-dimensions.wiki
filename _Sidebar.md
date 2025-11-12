@@ -1,7 +1,7 @@
 # 📚 Navigation
 - [Home](Home)
-- Table of Contents
-- Useful Links
+   - [Table of Contents](Table-of-Contents)
+   - [Useful Links](Useful-Links)
 
 ## 🔍 Core Sections
 - [Data Dictionary](Data-Dictionary)
